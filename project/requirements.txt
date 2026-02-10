@@ -1,0 +1,18 @@
+# ─── Core ────────────────────────────────────────────────
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+
+# ─── Visualisation ───────────────────────────────────────
+matplotlib>=3.7
+seaborn>=0.12
+
+# ─── Gradient Boosting ───────────────────────────────────
+xgboost>=2.0
+
+# ─── Web Interface ───────────────────────────────────────
+streamlit>=1.30
+
+# ─── Data Download (optional) ────────────────────────────
+kagglehub>=0.1
